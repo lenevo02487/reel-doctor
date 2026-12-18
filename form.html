@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Reel Doctor — Send Your Reel</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:system-ui,sans-serif}
+body{background:#0d0d12;color:#f5f5f7;padding:32px 16px 56px}
+.wrap{max-width:560px;margin:0 auto}
+.tag{display:inline-block;background:#2ecc71;color:#062b18;font-weight:800;font-size:13px;padding:4px 12px;border-radius:999px}
+h1{font-size:30px;margin:16px 0 8px}.sub{color:#c9c9d1;margin-bottom:24px}
+label{display:block;font-weight:700;margin:18px 0 6px}
+input,select,textarea{width:100%;background:#17171f;border:1px solid #33333f;border-radius:10px;color:#f5f5f7;padding:13px 14px;font-size:16px}
+small{color:#9a9aa5}
+.btn{width:100%;background:#e63946;color:#fff;border:0;font-weight:800;font-size:18px;padding:15px;border-radius:999px;margin-top:26px;cursor:pointer}
+.note{background:#17171f;border:1px solid #26262f;border-radius:12px;padding:14px;margin-top:20px;color:#c9c9d1;font-size:14px}
+</style></head><body><div class="wrap">
+<span class="tag">PAYMENT DONE ✓</span>
+<h1>Now send your reel</h1>
+<p class="sub">Fill this form and your report will reach your email within 24 hours. The Creator Kit comes with it.</p>
+<!-- ENDPOINT: Abhi ke chune email par FormSubmit endpoint yahan lagega, phir ye page live hoga -->
+<form action="https://formsubmit.co/noble02487@gmail.com" method="POST">
+<input type="hidden" name="_subject" value="Reel Doctor — New Report Order">
+<input type="hidden" name="_captcha" value="true">
+<input type="hidden" name="_next" value="https://lenevo02487.github.io/reel-doctor/thanks.html">
+<input type="hidden" name="_template" value="table">
+<input type="text" name="_honey" style="display:none">
+<label>Your name</label><input name="name" required placeholder="Your name">
+<label>Instagram username</label><input name="instagram" required placeholder="@your.page">
+<label>Reel link</label><input name="reel_link" type="url" required placeholder="https://www.instagram.com/reel/...">
+<small>Send the exact reel you want checked. The reel must be public.</small>
+<label>Your niche</label>
+<select name="niche"><option>Story / Real Story</option><option>Comedy</option><option>Fitness</option><option>Finance</option><option>Beauty / Fashion</option><option>Tech</option><option>Something else</option></select>
+<label>Email for your report</label><input name="email" type="email" required placeholder="you@email.com">
+<label>Your biggest problem?</label>
+<textarea name="problem" rows="3" placeholder="No views / people don't stop / followers not growing..."></textarea>
+<button class="btn" type="submit">Send for My Report</button>
+</form>
+<div class="note">🔒 We never ask for your password. Only your public reel link. This report is expert advice, not a guarantee of views.</div>
+</div></body></html>
